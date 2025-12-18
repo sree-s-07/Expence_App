@@ -47,14 +47,14 @@ const History = ({
 
   return (
     <>
-      <div className='h-screen w-screen bg-gray-200 flex justify-center items-center'>
+      <div className=' h-full lg:h-screen w-screen bg-gray-200 flex justify-center items-center'>
         <div className='h-[600px] w-[1250px] bg-white rounded-2xl'>
           
           <header className=' bg-[rgb(128,89,171)] h-[100px] w-full rounded-t-2xl text-center flex'>
             <div className="heading p-5">
-              <h1 className='text-4xl text-white font-bold'>EXPENCE TRACKER</h1>
+              <h1 className=' text-3xl my-3 lg:text-4xl text-white font-bold'>EXPENCE TRACKER</h1>
             </div>
-            <div className="history ml-auto text-3xl p-5 mt-2 text-white">
+            <div className="  lg:history ml-auto text-3xl p-5 mt-2 text-white">
               <Link to='/'><FaArrowLeft /></Link>
             </div>
           </header>

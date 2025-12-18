@@ -94,10 +94,10 @@ const Home = ({ allData, setAllData,
 
     return (
         <div className='h-screen w-screen bg-gray-200 flex justify-center items-center ' >
-            <div className='h-[600px] w-[1250px] bg-white rounded-2xl'>
+            <div className=' h-screen lg:h-[600px] w-[1250px] bg-white rounded-2xl'>
                 <header className=' bg-[rgb(128,89,171)] h-[100px] w-full rounded-t-2xl text-center flex'>
                     <div className="heading p-5">
-                        <h1 className='text-4xl text-white font-bold '>EXPENCE TRACKER</h1>
+                        <h1 className=' text-2xl my-3 lg:text-4xl text-white font-bold '>EXPENCE TRACKER</h1>
                     </div>
                     <div className="history ml-auto text-3xl mt-2 p-5 text-white flex gap-3">
                         <Link to='/history'><FaHistory /></Link>
@@ -105,7 +105,8 @@ const Home = ({ allData, setAllData,
                     </div>
                 </header>
 
-                <div className="main h-[50%] w-full flex gap-20 justify-center">
+                <div className="h-screen content-center items-center lg:h-[50%] w-full flex flex-col md:flex-row gap-4 md:gap-20 justify-center">
+
                     <div id='Balance-card' className="h-[200px] w-[300px] bg-white shadow-2xl rounded-2xl mt-15 flex  items-center flex-col">
                         <h1 className='text-4xl mt-6 mb-10'>Balance</h1>
                         <h1 className='text-4xl'>{balance}</h1>
@@ -123,7 +124,7 @@ const Home = ({ allData, setAllData,
                 </div>
 
 
-                <div className='Transactions '>
+                <div  className='Transactions text-center my-5   lg:text-left  '>
                     <h1 className='text-4xl ml-7'>Add New Transactions</h1>
                     <input className='border-2 p-3 rounded-[5px] w-[210px] px-4 m-5' type="date" placeholder='Transaction Date' value={date} onChange={(e) => setDate(e.target.value)} />
 
